@@ -20,7 +20,7 @@ const Logo = ({ size = 'md', showText = true }: LogoProps) => {
         <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/25 to-transparent opacity-80" />
         {/* Logo letters */}
         <span className={`${sizes[size].letters} font-black text-white relative z-10 tracking-tight`}>
-          GWE
+          GRACE WORKS Enterprises
         </span>
       </div>
       {showText && (

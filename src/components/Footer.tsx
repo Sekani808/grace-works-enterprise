@@ -24,7 +24,7 @@ const Footer = () => {
           <div className="space-y-5">
             <Logo size="md" />
             <p className="text-primary-foreground/70 text-sm leading-relaxed mt-4">
-              {businessConfig.tagline}. Quality devices for students, gamers, and professionals.
+              {businessConfig.tagline}. Quality devices for students and professionals.
             </p>
             <div className="flex gap-4">
               <a
